@@ -40,6 +40,10 @@ Al conectarse, se le preguntará el tipo de sistema operativo de el host remoto,
 
 <img width="960" height="483" alt="image" src="https://github.com/user-attachments/assets/0f26f275-fe5c-4c51-a267-caeb33ef2c4a" />
 
+## Conexión fuera de la universidad
+El servidor es accesible desde fuera de la universidad. Si necesita conectarse desde otro lugar (su casa por ejemplo) debe conectarse por medio del proxy del departamento. Puede encontrar la guía de conexión por SSH en el contenido del curso, debe agregar al comando de conexión la especificación del proxy. 
+
+
 # Entrar al espacio de trabajo
 
 El servidor tiene preparada una carpeta de trabajo que puede utilizar, donde podrá subir sus archivos y desarrollar sus programas. Para ingresar diríjase al explorador de archivos y seleccione "open folder".
@@ -53,4 +57,5 @@ Aparecerá una pequeña ventana mostrando el directorio home con su nombre de us
 En este momento, ya podrá ver el ambiente de desarrollo. Siga las instrucciones en el "README.md" para poder compilar y ejecutar sus programas en C. Para esto, necesitará utilizar la terminal. En caso de que no vea la terminal en su ventana, puede abrirla seleccionando en el menú superior "Terminal->New Terminal". También puede utilizar el comando (ctr+J) o en mac (⌘+J).
 
 <img width="960" height="479" alt="image" src="https://github.com/user-attachments/assets/677ea061-3bf3-4e6b-ace2-9c42b4c47f3a" />
+
 
