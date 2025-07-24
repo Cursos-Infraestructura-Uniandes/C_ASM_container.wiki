@@ -40,6 +40,8 @@ Al conectarse, se le preguntará el tipo de sistema operativo de el host remoto,
 
 <img width="960" height="483" alt="image" src="https://github.com/user-attachments/assets/0f26f275-fe5c-4c51-a267-caeb33ef2c4a" />
 
+# Entrar al espacio de trabajo
+
 El servidor tiene preparada una carpeta de trabajo que puede utilizar, donde podrá subir sus archivos y desarrollar sus programas. Para ingresar diríjase al explorador de archivos y seleccione "open folder".
 
 <img width="963" height="479" alt="image" src="https://github.com/user-attachments/assets/50a79d7e-fec6-4fe4-84c0-61f511757901" />
