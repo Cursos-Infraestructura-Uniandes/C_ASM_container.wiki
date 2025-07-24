@@ -9,7 +9,7 @@ Para poder conectarse al ambiente de desarrollo usted necesita las siguientes he
 
 # Conexión
 
-Para realizar la conexión debe conectarse remotamente por SSH con su usuario al servidor asignado. 
+Para realizar la conexión debe conectarse remotamente por SSH con su usuario al servidor asignado. Para esto debe construir el siguiente comando (el cual será utilizado más adelante).
 
 ```
 ssh <username>@<serverIPAddress> -p <portNumber>
@@ -32,5 +32,23 @@ Allí escriba el comando de conexión por ssh para generar la conexión.
 
 <img width="954" height="482" alt="image" src="https://github.com/user-attachments/assets/5946080c-c65a-4869-a598-c5e9f8f1c090" />
 
+Siguiendo el ejemplo hipotético expuesto anteriormente:
 
+<img width="587" height="85" alt="image" src="https://github.com/user-attachments/assets/53d376df-c1d7-45b4-add1-e8b4aee1d4ea" />
+
+Al conectarse, se le preguntará el tipo de sistema operativo de el host remoto, seleccione la opción "Linux", luego le preguntará si quiere aceptar el fingerprint del servidor, seleccione "yes". Finalmente le pedirá la contraseña de su usuario, ingrésela y de ser correcto se abra conectado al ambiente de desarrollo, debería ver en la parte inferior derecha que esta conectado por SSH a la IP asignada. 
+
+<img width="960" height="483" alt="image" src="https://github.com/user-attachments/assets/0f26f275-fe5c-4c51-a267-caeb33ef2c4a" />
+
+El servidor tiene preparada una carpeta de trabajo que puede utilizar, donde podrá subir sus archivos y desarrollar sus programas. Para ingresar diríjase al explorador de archivos y seleccione "open folder".
+
+<img width="963" height="479" alt="image" src="https://github.com/user-attachments/assets/50a79d7e-fec6-4fe4-84c0-61f511757901" />
+
+Aparecerá una pequeña ventana mostrando el directorio home con su nombre de usuario ("testing" en la imagen). Seleccione la carpeta "work".
+
+<img width="960" height="479" alt="image" src="https://github.com/user-attachments/assets/b3846e89-95e5-4957-a2de-6008bda24186" />
+
+En este momento, ya podrá ver el ambiente de desarrollo. Siga las instrucciones en el "README.md" para poder compilar y ejecutar sus programas en C. Para esto, necesitará utilizar la terminal. En caso de que no vea la terminal en su ventana, puede abrirla seleccionando en el menú superior "Terminal->New Terminal". También puede utilizar el comando (ctr+J) o en mac (⌘+J).
+
+<img width="960" height="479" alt="image" src="https://github.com/user-attachments/assets/677ea061-3bf3-4e6b-ace2-9c42b4c47f3a" />
 
