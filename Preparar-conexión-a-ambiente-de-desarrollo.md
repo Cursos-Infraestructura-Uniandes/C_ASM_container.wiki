@@ -3,7 +3,7 @@
 Para poder conectarse al ambiente de desarrollo usted necesitará las siguientes herramientas:
 
 1. [Visual Studio Code](https://code.visualstudio.com/) <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/3a664ecb-802e-4529-a474-bfb590771649" />
-> * Extensión "Remote - SSH" de Microsoft.
+> * [Extensión "Remote - SSH" de Microsoft](https://github.com/Cursos-Infraestructura-Uniandes/C_ASM_container/wiki/Extensiones-de-VSCode)
 > 
 <img width="787" height="142" alt="image" src="https://github.com/user-attachments/assets/68fb42ea-94e9-4ff8-b919-8642b902a54c" />
 
