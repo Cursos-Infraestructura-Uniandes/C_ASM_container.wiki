@@ -1,1 +1,2 @@
-Welcome to the C_ASM_container wiki!
+# TIC uniandes ambiente de trabajo
+Bienvenido al repositorio del ambiente de trabajo para desarrollo en C y ensamblador con IA32. En este repositorio encontrará como ejecutar un ambiente de pruebas en local desde el cual puede desarrollar usando el navegador web o si esta viendo el curso, las guías para la conexión al ambiente de trabajo preparado para usted!
